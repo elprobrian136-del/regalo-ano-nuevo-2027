@@ -1,0 +1,290 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #faf9f5;
+    color: #75613b;
+    font-family: Georgia, serif;
+    min-height: 100vh;
+}
+
+/* PORTADA */
+
+.portada {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.decoracion {
+    color: #c9a34c;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.etiqueta {
+    color: #b18b3f;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #a17c35;
+    font-size: clamp(35px, 7vw, 65px);
+    margin-bottom: 20px;
+}
+
+.descripcion {
+    color: #80745e;
+    line-height: 1.8;
+    max-width: 450px;
+}
+
+.linea {
+    width: 100px;
+    height: 1px;
+    background-color: #c9a34c;
+    margin: 30px 0;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+/* TEMPORIZADOR */
+
+.temporizador {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.tiempo {
+    background-color: white;
+    border: 1px solid #e8dfc9;
+    border-radius: 12px;
+    padding: 18px 12px;
+    width: 85px;
+    box-shadow: 0 5px 15px #00000008;
+}
+
+.tiempo span {
+    display: block;
+    color: #a17c35;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.tiempo small {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #95866a;
+}
+
+#estado {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #97845f;
+}
+
+/* BOTONES */
+
+button {
+    background-color: #c4a04d;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover:not(:disabled) {
+    background-color: #a17c35;
+    transform: scale(1.05);
+}
+
+button:disabled {
+    background-color: #d6cfbf;
+    color: #777;
+    cursor: not-allowed;
+}
+
+/* BOTÓN DE MÚSICA FIJO */
+
+.boton-musica {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+
+    background-color: white;
+    color: #a17c35;
+
+    border: 1px solid #c9a34c;
+    border-radius: 25px;
+
+    padding: 12px 18px;
+    font-size: 13px;
+    margin-top: 0;
+
+    box-shadow: 0 4px 15px #00000012;
+}
+
+.boton-musica:hover:not(:disabled) {
+    background-color: #f5edda;
+}
+
+/* FECHA */
+
+.fecha {
+    margin-top: 25px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #a18a5b;
+}
+
+/* SORPRESA */
+
+.sorpresa {
+    display: none;
+    min-height: 100vh;
+    padding: 85px 20px 65px;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.sorpresa.activa {
+    display: flex;
+}
+
+/* COLLAGE */
+
+.galeria {
+    width: 100%;
+    max-width: 850px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px 20px;
+    align-items: center;
+}
+
+.foto {
+    background: white;
+    padding: 9px 9px 18px;
+    border: 1px solid #d8bd7b;
+    border-radius: 5px;
+    box-shadow: 0 7px 20px #8c754022;
+    transition: transform 0.4s ease;
+}
+
+.foto img {
+    width: 100%;
+    height: 240px;
+    display: block;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.foto1 {
+    transform: rotate(-5deg);
+}
+
+.foto2 {
+    transform: rotate(4deg);
+}
+
+.foto3 {
+    transform: rotate(-3deg);
+}
+
+.foto4 {
+    transform: rotate(5deg);
+}
+
+.foto5 {
+    transform: rotate(-4deg);
+}
+
+.foto6 {
+    transform: rotate(3deg);
+}
+
+.foto7 {
+    transform: rotate(-4deg);
+}
+
+.foto8 {
+    transform: rotate(5deg);
+}
+
+.foto9 {
+    transform: rotate(-3deg);
+}
+
+.foto:hover {
+    transform: scale(1.04) rotate(0deg);
+    z-index: 2;
+}
+
+/* FRASE FINAL */
+
+.frase {
+    color: #a17c35;
+    font-size: clamp(23px, 4vw, 36px);
+    max-width: 650px;
+    line-height: 1.5;
+}
+
+.firma {
+    margin-top: 40px;
+    color: #a17c35;
+    font-style: italic;
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px 12px;
+    }
+
+    .foto img {
+        height: 170px;
+    }
+
+    .tiempo {
+        width: 72px;
+        padding: 15px 5px;
+    }
+
+    .tiempo span {
+        font-size: 25px;
+    }
+
+    .boton-musica {
+        top: 12px;
+        right: 12px;
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+}

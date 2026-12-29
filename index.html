@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenido, 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BOTÓN DE MÚSICA -->
+    <button id="musicaBoton" class="boton-musica">
+        ♫ Reproducir música
+    </button>
+
+    <!-- PORTADA -->
+    <main class="portada" id="portada">
+
+        <div class="decoracion">✦</div>
+
+        <p class="etiqueta">UN NUEVO COMIENZO</p>
+
+        <h1>Bienvenido, 2027</h1>
+
+        <p class="descripcion">
+            Un nuevo año, nuevos recuerdos
+            y muchos momentos por vivir.
+        </p>
+
+        <div class="linea"></div>
+
+        <h2>La sorpresa estará disponible en...</h2>
+
+        <!-- TEMPORIZADOR -->
+        <div class="temporizador">
+
+            <div class="tiempo">
+                <span id="dias">00</span>
+                <small>DÍAS</small>
+            </div>
+
+            <div class="tiempo">
+                <span id="horas">00</span>
+                <small>HORAS</small>
+            </div>
+
+            <div class="tiempo">
+                <span id="minutos">00</span>
+                <small>MIN</small>
+            </div>
+
+            <div class="tiempo">
+                <span id="segundos">00</span>
+                <small>SEG</small>
+            </div>
+
+        </div>
+
+        <p id="estado">
+            Nuestra sorpresa aún está esperando...
+        </p>
+
+        <button id="boton" disabled>
+            🔒 Todavía no puedes entrar
+        </button>
+
+        <p class="fecha">
+            01 · 01 · 2027 — 00:00
+        </p>
+
+    </main>
+
+
+    <!-- SORPRESA -->
+    <section class="sorpresa" id="sorpresa">
+
+        <p class="etiqueta">✦ FELIZ AÑO NUEVO ✦</p>
+
+        <h1>¡Feliz 2027!</h1>
+
+        <p class="descripcion">
+            Un año más para crear recuerdos juntos.
+        </p>
+
+        <!-- COLLAGE DE FOTOGRAFÍAS -->
+        <div class="galeria">
+
+            <div class="foto foto1">
+                <img src="fotos/recuerdo1.jpg.jpeg" alt="Recuerdo 1">
+            </div>
+
+            <div class="foto foto2">
+                <img src="fotos/recuerdo2.jpg.jpeg" alt="Recuerdo 2">
+            </div>
+
+            <div class="foto foto3">
+                <img src="fotos/recuerdo3.jpg.jpeg" alt="Recuerdo 3">
+            </div>
+
+            <div class="foto foto4">
+                <img src="fotos/recuerdo4.jpg.jpeg" alt="Recuerdo 4">
+            </div>
+
+            <div class="foto foto5">
+                <img src="fotos/recuerdo5.jpg.jpeg" alt="Recuerdo 5">
+            </div>
+
+            <div class="foto foto6">
+                <img src="fotos/recuerdo6.jpg.jpeg" alt="Recuerdo 6">
+            </div>
+
+            <div class="foto foto7">
+                <img src="fotos/recuerdo7.jpg.jpeg" alt="Recuerdo 7">
+            </div>
+
+            <div class="foto foto8">
+                <img src="fotos/recuerdo8.jpg.jpeg" alt="Recuerdo 8">
+            </div>
+
+            <div class="foto foto9">
+                <img src="fotos/recuerdo9.jpg.jpeg" alt="Recuerdo 9">
+            </div>
+
+        </div>
+
+        <div class="linea"></div>
+
+        <h2 class="frase">
+            Por un año, por más momentos
+            como estos a tu lado.
+        </h2>
+
+        <p class="descripcion">
+            Que este nuevo año nos regale
+            muchos recuerdos más.
+        </p>
+
+        <p class="firma">
+            Con mucho cariño.
+        </p>
+
+    </section>
+
+
+    <!-- ARCHIVO DE MÚSICA -->
+    <audio id="musica" loop>
+        <source src="musica/cancion.mp3.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
