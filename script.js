@@ -5,7 +5,7 @@
 // ==================================
 
 const fechaObjetivo = new Date(
-    "2026-12-28T00:00:00-05:00"
+    "2027-01-01T00:00:00-05:00"
 ).getTime();
 
 const dias = document.getElementById("dias");
