@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -124,24 +123,20 @@ button:disabled {
     cursor: not-allowed;
 }
 
-/* BOTÓN DE MÚSICA FIJO */
+/* BOTÓN DE MÚSICA */
 
 .boton-musica {
     position: fixed;
     top: 20px;
     right: 20px;
     z-index: 1000;
-
     background-color: white;
     color: #a17c35;
-
     border: 1px solid #c9a34c;
     border-radius: 25px;
-
     padding: 12px 18px;
     font-size: 13px;
     margin-top: 0;
-
     box-shadow: 0 4px 15px #00000012;
 }
 
@@ -162,20 +157,171 @@ button:disabled {
 
 .sorpresa {
     display: none;
+    position: relative;
     min-height: 100vh;
     padding: 85px 20px 65px;
     text-align: center;
     align-items: center;
     flex-direction: column;
+    isolation: isolate;
 }
 
 .sorpresa.activa {
     display: flex;
 }
 
+/* DECORACIONES ANIMADAS */
+
+.fondo-decorativo {
+    position: absolute;
+    top: 180px;
+    left: 0;
+    width: 100%;
+    height: 950px;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.fondo-decorativo span {
+    position: absolute;
+    color: #c9a34c;
+    font-size: 25px;
+    opacity: 0;
+    animation: flotar 9s infinite ease-in-out;
+}
+
+/* POSICIÓN DE LAS ESTRELLAS Y CORAZONES */
+
+.fondo-decorativo span:nth-child(1) {
+    left: 5%;
+    top: 15%;
+    animation-delay: 0s;
+}
+
+.fondo-decorativo span:nth-child(2) {
+    left: 85%;
+    top: 10%;
+    animation-delay: 2s;
+}
+
+.fondo-decorativo span:nth-child(3) {
+    left: 15%;
+    top: 40%;
+    animation-delay: 1s;
+}
+
+.fondo-decorativo span:nth-child(4) {
+    left: 90%;
+    top: 35%;
+    animation-delay: 3s;
+}
+
+.fondo-decorativo span:nth-child(5) {
+    left: 3%;
+    top: 65%;
+    animation-delay: 4s;
+}
+
+.fondo-decorativo span:nth-child(6) {
+    left: 75%;
+    top: 55%;
+    animation-delay: 1.5s;
+}
+
+.fondo-decorativo span:nth-child(7) {
+    left: 95%;
+    top: 75%;
+    animation-delay: 2.5s;
+}
+
+.fondo-decorativo span:nth-child(8) {
+    left: 25%;
+    top: 80%;
+    animation-delay: 3.5s;
+}
+
+.fondo-decorativo span:nth-child(9) {
+    left: 65%;
+    top: 20%;
+    animation-delay: 4.5s;
+}
+
+.fondo-decorativo span:nth-child(10) {
+    left: 45%;
+    top: 90%;
+    animation-delay: 2s;
+}
+
+.fondo-decorativo span:nth-child(11) {
+    left: 55%;
+    top: 45%;
+    animation-delay: 5s;
+}
+
+.fondo-decorativo span:nth-child(12) {
+    left: 10%;
+    top: 90%;
+    animation-delay: 3s;
+}
+
+.fondo-decorativo span:nth-child(13) {
+    left: 80%;
+    top: 90%;
+    animation-delay: 1s;
+}
+
+.fondo-decorativo span:nth-child(14) {
+    left: 35%;
+    top: 15%;
+    animation-delay: 4s;
+}
+
+.fondo-decorativo span:nth-child(15) {
+    left: 95%;
+    top: 50%;
+    animation-delay: 5.5s;
+}
+
+.fondo-decorativo span:nth-child(16) {
+    left: 20%;
+    top: 60%;
+    animation-delay: 6s;
+}
+
+/* MOVIMIENTO */
+
+@keyframes flotar {
+
+    0% {
+        transform: translateY(35px) rotate(0deg) scale(0.7);
+        opacity: 0;
+    }
+
+    25% {
+        opacity: 0.65;
+    }
+
+    50% {
+        transform: translateY(-35px) rotate(25deg) scale(1.1);
+        opacity: 0.9;
+    }
+
+    75% {
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: translateY(-80px) rotate(50deg) scale(0.7);
+        opacity: 0;
+    }
+}
+
 /* COLLAGE */
 
 .galeria {
+    position: relative;
+    z-index: 1;
     width: 100%;
     max-width: 850px;
     margin: 40px auto;
@@ -196,11 +342,23 @@ button:disabled {
 
 .foto img {
     width: 100%;
-    height: 240px;
+    height: 220px;
     display: block;
     object-fit: cover;
     border-radius: 3px;
 }
+
+/* TAMAÑOS */
+
+.foto.grande img {
+    height: 310px;
+}
+
+.foto.mediana img {
+    height: 200px;
+}
+
+/* ROTACIONES */
 
 .foto1 {
     transform: rotate(-5deg);
@@ -238,6 +396,18 @@ button:disabled {
     transform: rotate(-3deg);
 }
 
+.foto10 {
+    transform: rotate(-4deg);
+}
+
+.foto11 {
+    transform: rotate(-5deg);
+}
+
+.foto12 {
+    transform: rotate(-3deg);
+}
+
 .foto:hover {
     transform: scale(1.04) rotate(0deg);
     z-index: 2;
@@ -271,6 +441,14 @@ button:disabled {
         height: 170px;
     }
 
+    .foto.grande img {
+        height: 230px;
+    }
+
+    .foto.mediana img {
+        height: 160px;
+    }
+
     .tiempo {
         width: 72px;
         padding: 15px 5px;
@@ -287,4 +465,31 @@ button:disabled {
         font-size: 12px;
     }
 
+}
+/* Movimiento suave de las fotografías */
+.foto {
+    animation: fotosFlotando 6s ease-in-out infinite;
+}
+
+/* Diferentes tiempos para cada foto */
+.foto1 { animation-delay: 0s; }
+.foto2 { animation-delay: 1s; }
+.foto3 { animation-delay: 2s; }
+.foto4 { animation-delay: 3s; }
+.foto5 { animation-delay: 1.5s; }
+.foto6 { animation-delay: 2.5s; }
+.foto7 { animation-delay: 0.5s; }
+.foto8 { animation-delay: 3.5s; }
+.foto9 { animation-delay: 1.2s; }
+.foto10 { animation-delay: 2.2s; }
+.foto11 { animation-delay: 0.8s; }
+.foto12 { animation-delay: 3s; }
+
+@keyframes fotosFlotando {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(12px);
+    }
 }
